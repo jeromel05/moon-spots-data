@@ -1,0 +1,183 @@
+{
+ "format": "moonspots-packs/1",
+ "built": "3 Dec 2026",
+ "packs": [
+  {
+   "id": "charlottenburg-wilmersdorf",
+   "name": "Charlottenburg-Wilmersdorf",
+   "file": "packs/charlottenburg-wilmersdorf-20261203.ndjson.gz",
+   "bytes": 8096898,
+   "raw": 40259840,
+   "sha256": "49a9b8a057184dc18265c4d9adbe5ae653c46c64d22d98780f6612c12bf37e83"
+  },
+  {
+   "id": "friedrichshain-kreuzberg",
+   "name": "Friedrichshain-Kreuzberg",
+   "file": "packs/friedrichshain-kreuzberg-20261203.ndjson.gz",
+   "bytes": 5783163,
+   "raw": 28811431,
+   "sha256": "3951ea4e693d56d610c32e82d0ea285355e420bf195132bb12ac6cecdf947215"
+  },
+  {
+   "id": "lichtenberg",
+   "name": "Lichtenberg",
+   "file": "packs/lichtenberg-20261203.ndjson.gz",
+   "bytes": 6625695,
+   "raw": 33616009,
+   "sha256": "b6bb7b805b4ea844a72c268d4762be6ee456b46a2752acdb73fa91c2a6024842"
+  },
+  {
+   "id": "marzahn-hellersdorf",
+   "name": "Marzahn-Hellersdorf",
+   "file": "packs/marzahn-hellersdorf-20261203.ndjson.gz",
+   "bytes": 8599627,
+   "raw": 44307353,
+   "sha256": "edbbee0e4422bf3bc567fa5126f76ccb58b08530bf9cf9041c423184bb541835"
+  },
+  {
+   "id": "mitte",
+   "name": "Mitte",
+   "file": "packs/mitte-20261203.ndjson.gz",
+   "bytes": 8272528,
+   "raw": 41649632,
+   "sha256": "442a9d4387952882e01084dd16b902bf6782a9c82be61afb320a6f7914c16812"
+  },
+  {
+   "id": "neukoelln",
+   "name": "Neukölln",
+   "file": "packs/neukoelln-20261203.ndjson.gz",
+   "bytes": 8772070,
+   "raw": 45872556,
+   "sha256": "6cdf9767501a006935eb1e7c78fa58bc9962caa05918cb14e5fa9b8a4c118317"
+  },
+  {
+   "id": "pankow",
+   "name": "Pankow",
+   "file": "packs/pankow-20261203.ndjson.gz",
+   "bytes": 11980642,
+   "raw": 61100454,
+   "sha256": "0bbfcb4cded9fd341d742dbae1cbfd07d4fdf3c36846b8d4e527bfae6f6336a4"
+  },
+  {
+   "id": "reinickendorf",
+   "name": "Reinickendorf",
+   "file": "packs/reinickendorf-20261203.ndjson.gz",
+   "bytes": 10298867,
+   "raw": 52606657,
+   "sha256": "d7cc21e6b4b5d41c5cde62aed4146a0052a4f037306f2da4b683680885c12836"
+  },
+  {
+   "id": "spandau",
+   "name": "Spandau",
+   "file": "packs/spandau-20261203.ndjson.gz",
+   "bytes": 8759336,
+   "raw": 44487167,
+   "sha256": "e014ddf2aa4919baaa4d52da9c93a81c337abbde94efe1fdf51d6b88510c1537"
+  },
+  {
+   "id": "steglitz-zehlendorf",
+   "name": "Steglitz-Zehlendorf",
+   "file": "packs/steglitz-zehlendorf-20261203.ndjson.gz",
+   "bytes": 12091995,
+   "raw": 61965330,
+   "sha256": "96aab7a50e859410a54e3b2cfb41893bc384c64dc83207707e3d12a08d169bce"
+  },
+  {
+   "id": "tempelhof-schoeneberg",
+   "name": "Tempelhof-Schöneberg",
+   "file": "packs/tempelhof-schoeneberg-20261203.ndjson.gz",
+   "bytes": 10055938,
+   "raw": 52948810,
+   "sha256": "1ee55941e5b0ddaa30529e58a2ab7db7bb553386511e0c4d9dde67e2015ceceb"
+  },
+  {
+   "id": "treptow-koepenick",
+   "name": "Treptow-Köpenick",
+   "file": "packs/treptow-koepenick-20261203.ndjson.gz",
+   "bytes": 14040607,
+   "raw": 71381622,
+   "sha256": "d158a59f01a1067a38241c11b91f72de2720319d2efb572f4c4c6da0d113f094"
+  },
+  {
+   "id": "potsdam",
+   "name": "Potsdam",
+   "group": "Brandenburg",
+   "file": "packs/potsdam-20261203.ndjson.gz",
+   "bytes": 7721269,
+   "raw": 40889139,
+   "sha256": "023b02960d7981c20b48d00645cc3375145fe391b9f5f2d450888e734f572cb8"
+  },
+  {
+   "id": "potsdam-mittelmark",
+   "name": "Werder, Teltow, Kleinmachnow (Potsdam-Mittelmark)",
+   "group": "Brandenburg",
+   "file": "packs/potsdam-mittelmark-20261203.ndjson.gz",
+   "bytes": 10670331,
+   "raw": 56558640,
+   "sha256": "c896ae95ba2c4a2f15de2230086969d0291fe04e5af23a67f87eb24fc2f572c0"
+  },
+  {
+   "id": "havelland",
+   "name": "Falkensee, Ketzin, Brieselang (Havelland)",
+   "group": "Brandenburg",
+   "file": "packs/havelland-20261203.ndjson.gz",
+   "bytes": 7791256,
+   "raw": 40924076,
+   "sha256": "ebed4fd606783ef68f3be272263573dddaaf5882e07ade350532e7d43ec8064c"
+  },
+  {
+   "id": "oberhavel",
+   "name": "Hohen Neuendorf, Mühlenbecker Land, Hennigsdorf (Oberhavel)",
+   "group": "Brandenburg",
+   "file": "packs/oberhavel-20261203.ndjson.gz",
+   "bytes": 9152162,
+   "raw": 48333683,
+   "sha256": "f7d123cc2bb56e791764d585c49afa4e388b0ea1151e95c2e93a9a818955b4cb"
+  },
+  {
+   "id": "barnim",
+   "name": "Bernau, Panketal, Ahrensfelde (Barnim)",
+   "group": "Brandenburg",
+   "file": "packs/barnim-20261203.ndjson.gz",
+   "bytes": 7334451,
+   "raw": 38553002,
+   "sha256": "8d613569a020458704a8277c71ab10deaaf2075453c68d814436db01d0ca3565"
+  },
+  {
+   "id": "maerkisch-oderland",
+   "name": "Neuenhagen, Hoppegarten, Rüdersdorf (Märkisch-Oderland)",
+   "group": "Brandenburg",
+   "file": "packs/maerkisch-oderland-20261203.ndjson.gz",
+   "bytes": 7895566,
+   "raw": 41695447,
+   "sha256": "91a9c61d3c1f2d0b20dd5f8f73c8cb8abd653572faf0ba92e8b85b088baeb544"
+  },
+  {
+   "id": "oder-spree",
+   "name": "Schöneiche, Grünheide, Erkner (Oder-Spree)",
+   "group": "Brandenburg",
+   "file": "packs/oder-spree-20261203.ndjson.gz",
+   "bytes": 3833852,
+   "raw": 19871837,
+   "sha256": "588f0e5e9d1e6bb75b0497846944d7ce8fc101f37e5a36ef5e72307e4104a11d"
+  },
+  {
+   "id": "dahme-spreewald",
+   "name": "Königs Wusterhausen, Schönefeld, Zeuthen (Dahme-Spreewald)",
+   "group": "Brandenburg",
+   "file": "packs/dahme-spreewald-20261203.ndjson.gz",
+   "bytes": 9721731,
+   "raw": 51336312,
+   "sha256": "719dac07ef6736e20db21d4f25b5d841774ee6d258366766667f4494d058dde7"
+  },
+  {
+   "id": "teltow-flaeming",
+   "name": "Blankenfelde-Mahlow, Ludwigsfelde, Großbeeren (Teltow-Fläming)",
+   "group": "Brandenburg",
+   "file": "packs/teltow-flaeming-20261203.ndjson.gz",
+   "bytes": 4916585,
+   "raw": 26338869,
+   "sha256": "f3298b42654ccd708012c6b413e25089ef9c72a11ab85bd25e47f9e243dd1bce"
+  }
+ ]
+}
